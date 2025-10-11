@@ -60,7 +60,7 @@
 
         function loadTargetUrl(key) {
             // 直接使用相对路径调用API
-            const apiUrl = `http://fh.1.xkxdv.com/api/get_target_url.php?key=${key}`;
+            const apiUrl = `https://api.1.xkxdv.com/api/get_target_url.php?key=${key}`;
             
             // 使用fetch API发送请求
             fetch(apiUrl)
@@ -93,7 +93,7 @@
         }
 
         window.onload = function() {
-            const key = getQueryParam('key');
+            const key = getQueryParam('t');
             if (!key) {
                 document.title = '提示';
                 document.body.innerHTML = '<h3>参数为空</h3>';
